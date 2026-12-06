@@ -1,6 +1,16 @@
+# Python 环境与缓存
 venv/
+.venv/
 __pycache__/
+*.pyc
+.pytest_cache/
+
+# 本地数据与配置
+data/
 *.db
 .env
+work/
 *.log
+
+# 其他
 .DS_Store

@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "学业管家 · 课程导入",
+  "version": "1.1.0",
+  "description": "只在你点击时读取当前学习通或智慧树页面，核对后保存到学业管家。",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "https://*.chaoxing.com/*",
+    "https://*.zhihuishu.com/*"
+  ],
+  "action": {
+    "default_title": "提取当前课程页面",
+    "default_popup": "popup.html"
+  }
+}

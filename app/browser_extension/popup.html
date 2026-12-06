@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>导入到学业管家</title>
+<style>
+  * { box-sizing: border-box; }
+  body { width: 320px; margin: 0; padding: 20px; color: #252822; background: #fafaf7; font: 14px/1.6 "Microsoft YaHei", sans-serif; }
+  h1 { font-size: 18px; margin: 0 0 4px; font-weight: 650; }
+  p { color: #72766d; margin: 0 0 18px; font-size: 12px; }
+  label { display: block; margin: 12px 0 5px; color: #666b61; font-size: 12px; }
+  input { width: 100%; border: 1px solid #d9dcd3; border-radius: 6px; padding: 8px; background: white; color: inherit; }
+  button { width: 100%; border: 0; border-radius: 6px; padding: 10px; margin-top: 16px; color: white; background: #355e4b; cursor: pointer; font-weight: 600; }
+  button:disabled { opacity: .5; cursor: wait; }
+  #status { min-height: 44px; margin-top: 14px; white-space: pre-wrap; color: #555b51; }
+  .error { color: #a13c32 !important; }
+  details { margin-top: 15px; font-size: 12px; color: #72766d; }
+  a { color: #355e4b; }
+</style>
+<body>
+  <h1>导入当前页面</h1>
+  <p>学习通 · 智慧树</p>
+  <label for="receiver">学业管家地址</label>
+  <input id="receiver" value="http://127.0.0.1:8765" spellcheck="false">
+  <button id="extract">提取本页任务</button>
+  <div id="status" role="status"></div>
+  <details><summary>隐私与使用说明</summary>仅在点击按钮时读取当前标签页。内容先进入学业管家的待确认列表，不会自动保存；未配置 AI 也可以导入页面中已有的标题和时间。</details>
+<script src="popup.js"></script>
+</body>
+</html>
